@@ -1,1 +1,0 @@
-# nyx-bot-legal
